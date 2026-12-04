@@ -16,6 +16,6 @@ Maintained-by:  thomas.dreibholz@gmail.com (Thomas Dreibholz)
 Primary-site:   https://www.nntb.no/~dreibh/netperfmeter/
                 2017 kB download/netperfmeter-2.0.18.tar.xz
 Original-site:  https://www.nntb.no/~dreibh/netperfmeter/
-Platforms:      Linux, FreeBSD, NetBSD, OpenBSD, Solaris, GNU/Hurd, MacOS
+Platforms:      Linux, FreeBSD, NetBSD, OpenBSD, Solaris, GNU Hurd, MacOS
 Copying-policy: GPL-3+
 End

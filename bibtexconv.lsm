@@ -13,6 +13,6 @@ Maintained-by:  thomas.dreibholz@gmail.com (Thomas Dreibholz)
 Primary-site:   https://www.nntb.no/~dreibh/bibtexconv
                 366 kB download/bibtexconv-2.2.5.tar.xz
 Original-site:  https://www.nntb.no/~dreibh/bibtexconv
-Platforms:      Linux, FreeBSD, NetBSD, OpenBSD, MacOS
+Platforms:      Linux, FreeBSD, NetBSD, OpenBSD, Solaris, GNU Hurd, MacOS
 Copying-policy: GPL-3+
 End
