@@ -1,6 +1,6 @@
 Begin4
 Title:          system-tools
-Version:        3.0.1
+Version:        3.0.2
 Entered-date:   2026-12-18
 Description:    System-Tools is a collection of utilities for system
                 management and maintenance.
@@ -35,7 +35,7 @@ Keywords:       System Information, System Administration, System Maintenance,
 Author:         thomas.dreibholz@gmail.com (Thomas Dreibholz)
 Maintained-by:  thomas.dreibholz@gmail.com (Thomas Dreibholz)
 Primary-site:   https://www.nntb.no/~dreibh/system-tools
-                3180 kB download/td-system-tools-3.0.1.tar.xz
+                3181 kB download/td-system-tools-3.0.2.tar.xz
 Original-site:  https://www.nntb.no/~dreibh/system-tools
 Platforms:      Linux, FreeBSD, NetBSD, OpenBSD, Solaris, GNU Hurd,
                 MacOS, Windows
